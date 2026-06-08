@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>cagent-starter | Multi-agent blog writing workflow</title>
+    <meta
+      name="description"
+      content="A starter project for running a Nebius-powered cagent / Docker Agent team that researches and writes technical blog posts."
+    />
+    <meta property="og:title" content="cagent-starter" />
+    <meta
+      property="og:description"
+      content="Run a focused AI agent team that searches the web, gathers sources, and writes a technical blog post."
+    />
+    <meta property="og:image" content="assets/hero-ai-workflow.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="cagent-starter home">
+        <span class="brand-mark" aria-hidden="true">cs</span>
+        <span>cagent-starter</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#run">Run</a>
+        <a href="https://github.com/tirth1263/cagent-starter">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <p class="eyebrow">AI Agent Example using cagent</p>
+          <h1 id="hero-title">cagent-starter</h1>
+          <p class="hero-copy">
+            A compact multi-agent workflow that researches a technical topic,
+            gathers sources, and writes a polished blog post with Nebius.
+          </p>
+          <div class="hero-actions" aria-label="Project links">
+            <a
+              class="button primary"
+              href="https://github.com/tirth1263/cagent-starter"
+              >View repository</a
+            >
+            <a class="button secondary" href="#run">Run the agent</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Project highlights">
+        <div class="intro-grid">
+          <article>
+            <strong>One YAML file</strong>
+            <span
+              >Define the coordinator, search agent, writer agent, model
+              provider, and toolsets.</span
+            >
+          </article>
+          <article>
+            <strong>Research first</strong>
+            <span
+              >The search agent gathers sourced information before the writer
+              drafts the article.</span
+            >
+          </article>
+          <article>
+            <strong>Ready to extend</strong>
+            <span
+              >Add editors, diagrammers, reviewers, publishing steps, or new
+              model providers.</span
+            >
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="section workflow-section">
+        <div class="section-heading">
+          <p class="eyebrow">Agent architecture</p>
+          <h2>Focused agents, clear handoffs</h2>
+        </div>
+        <div class="workflow-grid" aria-label="Agent workflow">
+          <article class="workflow-step">
+            <span class="step-index">01</span>
+            <h3>Root coordinator</h3>
+            <p>
+              Receives the writing prompt and controls the sequence. It
+              transfers work to one sub-agent at a time.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-index">02</span>
+            <h3>Web search agent</h3>
+            <p>
+              Uses the Docker DuckDuckGo MCP tool to find current information
+              and return sources.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-index">03</span>
+            <h3>Writer agent</h3>
+            <p>
+              Turns the research into a 750-word technical blog post for a
+              professional audience.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="run" class="section run-section">
+        <div class="run-layout">
+          <div class="section-heading">
+            <p class="eyebrow">Quick start</p>
+            <h2>Run the project</h2>
+            <p>
+              Clone the repository, set your Nebius API key, and run the agent
+              configuration from your terminal.
+            </p>
+          </div>
+          <div class="command-panel" aria-label="Run command">
+            <div class="command-header">
+              <span>Terminal</span>
+              <button
+                class="copy-button"
+                type="button"
+                data-copy-target="run-command"
+              >
+                Copy
+              </button>
+            </div>
+            <pre
+              id="run-command"
+            ><code>git clone https://github.com/tirth1263/cagent-starter.git
+cd cagent-starter
+cagent run nebius_blog_agent.yaml</code></pre>
+            <p class="copy-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built for practical AI agent orchestration.</span>
+      <a href="https://github.com/tirth1263/cagent-starter"
+        >github.com/tirth1263/cagent-starter</a
+      >
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
